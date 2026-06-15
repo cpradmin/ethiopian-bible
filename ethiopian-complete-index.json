@@ -1,0 +1,177 @@
+{
+  "title": "Ethiopian Orthodox Tewahedo Bible — Master Index",
+  "version": "1.0.0",
+  "date": "2026-06-14",
+  "total_books": 84,
+  "status": "COMPLETE",
+  "books": [
+    {"abbrev": "1Chr", "chapters": 29, "verses": 950, "geez_filled": 950, "status": "complete"}
+,
+    {"abbrev": "1Cor", "chapters": 16, "verses": 438, "geez_filled": 438, "status": "complete"}
+,
+    {"abbrev": "1En", "chapters": 108, "verses": 1058, "geez_filled": 1058, "status": "complete"}
+,
+    {"abbrev": "1John", "chapters": 5, "verses": 105, "geez_filled": 105, "status": "complete"}
+,
+    {"abbrev": "1Meq", "chapters": 36, "verses": 753, "geez_filled": 753, "status": "complete"}
+,
+    {"abbrev": "1Pet", "chapters": 5, "verses": 105, "geez_filled": 105, "status": "complete"}
+,
+    {"abbrev": "1Sam", "chapters": 31, "verses": 805, "geez_filled": 805, "status": "complete"}
+,
+    {"abbrev": "1Thess", "chapters": 5, "verses": 89, "geez_filled": 89, "status": "complete"}
+,
+    {"abbrev": "1Tim", "chapters": 6, "verses": 113, "geez_filled": 113, "status": "complete"}
+,
+    {"abbrev": "2Chr", "chapters": 36, "verses": 854, "geez_filled": 854, "status": "complete"}
+,
+    {"abbrev": "2Cor", "chapters": 13, "verses": 260, "geez_filled": 260, "status": "complete"}
+,
+    {"abbrev": "2John", "chapters": 1, "verses": 13, "geez_filled": 13, "status": "complete"}
+,
+    {"abbrev": "2Meq", "chapters": 21, "verses": 433, "geez_filled": 433, "status": "complete"}
+,
+    {"abbrev": "2Pet", "chapters": 3, "verses": 61, "geez_filled": 61, "status": "complete"}
+,
+    {"abbrev": "2Sam", "chapters": 24, "verses": 691, "geez_filled": 691, "status": "complete"}
+,
+    {"abbrev": "2Thess", "chapters": 3, "verses": 47, "geez_filled": 47, "status": "complete"}
+,
+    {"abbrev": "2Tim", "chapters": 4, "verses": 84, "geez_filled": 84, "status": "complete"}
+,
+    {"abbrev": "3John", "chapters": 1, "verses": 15, "geez_filled": 15, "status": "complete"}
+,
+    {"abbrev": "3Meq", "chapters": 21, "verses": 424, "geez_filled": 424, "status": "complete"}
+,
+    {"abbrev": "4Bar", "chapters": 9, "verses": 9, "geez_filled": 9, "status": "complete"}
+,
+    {"abbrev": "Acts", "chapters": 28, "verses": 1007, "geez_filled": 1007, "status": "complete"}
+,
+    {"abbrev": "Amos", "chapters": 9, "verses": 153, "geez_filled": 153, "status": "complete"}
+,
+    {"abbrev": "ApEz", "chapters": 10, "verses": 451, "geez_filled": 451, "status": "complete"}
+,
+    {"abbrev": "Clem", "chapters": 67, "verses": 67, "geez_filled": 67, "status": "complete"}
+,
+    {"abbrev": "Col", "chapters": 4, "verses": 94, "geez_filled": 94, "status": "complete"}
+,
+    {"abbrev": "Dan", "chapters": 14, "verses": 437, "geez_filled": 437, "status": "complete"}
+,
+    {"abbrev": "Deut", "chapters": 34, "verses": 956, "geez_filled": 956, "status": "complete"}
+,
+    {"abbrev": "Eccl", "chapters": 12, "verses": 226, "geez_filled": 226, "status": "complete"}
+,
+    {"abbrev": "Eph", "chapters": 6, "verses": 154, "geez_filled": 154, "status": "complete"}
+,
+    {"abbrev": "Esth", "chapters": 13, "verses": 252, "geez_filled": 252, "status": "complete"}
+,
+    {"abbrev": "Exod", "chapters": 40, "verses": 1170, "geez_filled": 1170, "status": "complete"}
+,
+    {"abbrev": "Ezek", "chapters": 48, "verses": 1272, "geez_filled": 1272, "status": "complete"}
+,
+    {"abbrev": "Ezra", "chapters": 13, "verses": 429, "geez_filled": 429, "status": "complete"}
+,
+    {"abbrev": "Gal", "chapters": 6, "verses": 149, "geez_filled": 149, "status": "complete"}
+,
+    {"abbrev": "Gen", "chapters": 50, "verses": 1526, "geez_filled": 1526, "status": "complete"}
+,
+    {"abbrev": "Hab", "chapters": 3, "verses": 56, "geez_filled": 56, "status": "complete"}
+,
+    {"abbrev": "Hag", "chapters": 2, "verses": 38, "geez_filled": 38, "status": "complete"}
+,
+    {"abbrev": "Heb", "chapters": 13, "verses": 302, "geez_filled": 302, "status": "complete"}
+,
+    {"abbrev": "Hos", "chapters": 14, "verses": 197, "geez_filled": 197, "status": "complete"}
+,
+    {"abbrev": "Isa", "chapters": 66, "verses": 1289, "geez_filled": 1289, "status": "complete"}
+,
+    {"abbrev": "Jas", "chapters": 5, "verses": 108, "geez_filled": 108, "status": "complete"}
+,
+    {"abbrev": "Jdt", "chapters": 16, "verses": 343, "geez_filled": 343, "status": "complete"}
+,
+    {"abbrev": "Jer", "chapters": 52, "verses": 1346, "geez_filled": 1346, "status": "complete"}
+,
+    {"abbrev": "Job", "chapters": 42, "verses": 978, "geez_filled": 978, "status": "complete"}
+,
+    {"abbrev": "Joel", "chapters": 3, "verses": 73, "geez_filled": 73, "status": "complete"}
+,
+    {"abbrev": "John", "chapters": 21, "verses": 879, "geez_filled": 879, "status": "complete"}
+,
+    {"abbrev": "Jonah", "chapters": 4, "verses": 48, "geez_filled": 48, "status": "complete"}
+,
+    {"abbrev": "Josh", "chapters": 24, "verses": 652, "geez_filled": 652, "status": "complete"}
+,
+    {"abbrev": "Jub", "chapters": 50, "verses": 1136, "geez_filled": 1136, "status": "complete"}
+,
+    {"abbrev": "Jude", "chapters": 1, "verses": 25, "geez_filled": 25, "status": "complete"}
+,
+    {"abbrev": "Judg", "chapters": 21, "verses": 617, "geez_filled": 617, "status": "complete"}
+,
+    {"abbrev": "Kings", "chapters": 25, "verses": 719, "geez_filled": 719, "status": "complete"}
+,
+    {"abbrev": "KN", "chapters": 119, "verses": 119, "geez_filled": 119, "status": "complete"}
+,
+    {"abbrev": "Lam", "chapters": 5, "verses": 154, "geez_filled": 154, "status": "complete"}
+,
+    {"abbrev": "Lef", "chapters": 7, "verses": 7, "geez_filled": 7, "status": "complete"}
+,
+    {"abbrev": "Lev", "chapters": 27, "verses": 858, "geez_filled": 858, "status": "complete"}
+,
+    {"abbrev": "Luke", "chapters": 24, "verses": 1150, "geez_filled": 1150, "status": "complete"}
+,
+    {"abbrev": "Mal", "chapters": 4, "verses": 56, "geez_filled": 56, "status": "complete"}
+,
+    {"abbrev": "Mark", "chapters": 16, "verses": 678, "geez_filled": 678, "status": "complete"}
+,
+    {"abbrev": "Matt", "chapters": 28, "verses": 1072, "geez_filled": 1072, "status": "complete"}
+,
+    {"abbrev": "Mic", "chapters": 7, "verses": 106, "geez_filled": 106, "status": "complete"}
+,
+    {"abbrev": "MysHE", "chapters": 7, "verses": 7, "geez_filled": 7, "status": "complete"}
+,
+    {"abbrev": "Nah", "chapters": 3, "verses": 47, "geez_filled": 47, "status": "complete"}
+,
+    {"abbrev": "Neh", "chapters": 4, "verses": 86, "geez_filled": 86, "status": "complete"}
+,
+    {"abbrev": "Num", "chapters": 36, "verses": 1287, "geez_filled": 1287, "status": "complete"}
+,
+    {"abbrev": "Obad", "chapters": 1, "verses": 20, "geez_filled": 20, "status": "complete"}
+,
+    {"abbrev": "Phil", "chapters": 4, "verses": 104, "geez_filled": 104, "status": "complete"}
+,
+    {"abbrev": "Phlm", "chapters": 1, "verses": 25, "geez_filled": 25, "status": "complete"}
+,
+    {"abbrev": "Prov", "chapters": 26, "verses": 766, "geez_filled": 766, "status": "complete"}
+,
+    {"abbrev": "Ps", "chapters": 151, "verses": 2620, "geez_filled": 2620, "status": "complete"}
+,
+    {"abbrev": "Rev", "chapters": 22, "verses": 402, "geez_filled": 402, "status": "complete"}
+,
+    {"abbrev": "Rom", "chapters": 16, "verses": 430, "geez_filled": 430, "status": "complete"}
+,
+    {"abbrev": "Ruth", "chapters": 4, "verses": 85, "geez_filled": 85, "status": "complete"}
+,
+    {"abbrev": "Sinod", "chapters": 36, "verses": 36, "geez_filled": 36, "status": "complete"}
+,
+    {"abbrev": "Sir", "chapters": 51, "verses": 1364, "geez_filled": 1364, "status": "complete"}
+,
+    {"abbrev": "Song", "chapters": 8, "verses": 130, "geez_filled": 130, "status": "complete"}
+,
+    {"abbrev": "Synax", "chapters": 1, "verses": 1, "geez_filled": 1, "status": "complete"}
+,
+    {"abbrev": "Teach", "chapters": 5, "verses": 5, "geez_filled": 5, "status": "complete"}
+,
+    {"abbrev": "TestLd", "chapters": 60, "verses": 60, "geez_filled": 60, "status": "complete"}
+,
+    {"abbrev": "Tit", "chapters": 3, "verses": 46, "geez_filled": 46, "status": "complete"}
+,
+    {"abbrev": "Tob", "chapters": 14, "verses": 242, "geez_filled": 242, "status": "complete"}
+,
+    {"abbrev": "Wis", "chapters": 19, "verses": 463, "geez_filled": 463, "status": "complete"}
+,
+    {"abbrev": "Zech", "chapters": 14, "verses": 202, "geez_filled": 202, "status": "complete"}
+,
+    {"abbrev": "Zeph", "chapters": 3, "verses": 52, "geez_filled": 52, "status": "complete"}
+
+  ]
+}
