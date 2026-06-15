@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Ethiopian Orthodox Tewahedo Bible: Complete 81-Book Canon in Ge'ez"
+authors:
+  - family-names: Bailey
+    given-names: Jonathan Michael
+    affiliation: IAM Divine Word Restoration Project
+date-released: "2026-06-14"
+version: "1.0.0"
+license: CC-BY-NC-SA-4.0
+repository-code: "https://github.com/cpradmin/ethiopian-bible"
+abstract: >-
+  Complete 81-book Ethiopian Orthodox Tewahedo Bible canon with Ge'ez
+  manuscript text and word-by-word Latin transliteration. Sourced from
+  Beta Masaheft TEI manuscripts (University of Hamburg). 84 books,
+  1,819 chapters, 37,136 verses, 538,363 words. IAM text policy:
+  Ge'ez primary, no Western imperial translations as main text.
+keywords:
+  - ethiopian-bible
+  - geez
+  - orthodox-canon
+  - tewahedo
+  - enoch
+  - jubilees
+  - meqabyan
+  - dead-sea-scrolls
+  - manuscript
+  - transliteration

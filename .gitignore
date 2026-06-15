@@ -1,0 +1,11 @@
+*.bak
+*.tmp
+*.swp
+*~
+.DS_Store
+node_modules/
+__pycache__/
+*.pyc
+build/
+dist/
+.env
