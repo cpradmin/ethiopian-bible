@@ -18,7 +18,7 @@ It is the Word of God — restored, digitized, and made freely available to anyo
 
 - **Messiah Yeshua** fulfills Isaiah 53 and Torah prophecy, confirmed pre-Christian by the Dead Sea Scrolls (1QIsa-a, 125 BCE).
 
-- **The Watcher Framework** — Genesis 6:1-4 describes a supernatural event. This is confirmed by the LXX ("angels of God"), the Dead Sea Scrolls, the Aramaic Targums, and 1 Enoch (preserved complete only in Ge'ez).
+- **The Watcher Framework** — Genesis 6:1-4 describes a supernatural event. This is supported by 1 Enoch (6:2: "the angels, the sons of heaven"), the Septuagint (which reads "angels of God" in Job 1:6 and Deut 32:8; the main Rahlfs text of Gen 6:2 reads "sons of God," though some manuscripts read "angels"), the Dead Sea Scrolls, and the Aramaic Targums (preserved complete only in Ge'ez).
 
 - **God's Appointed Times** (Leviticus 23) — the original festivals. Christmas and Easter are pagan substitutions with documented historical origins.
 
